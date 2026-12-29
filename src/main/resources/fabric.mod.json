@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "apples",
+	"version": "${version}",
+	"name": "Apples",
+	"description": "Infuse apples with potions for stackable, always-edible potion snacks, plus a set of precious-ore apples.",
+	"authors": [
+		"ZacMods"
+	],
+	"contact": {
+		"sources": "https://github.com/zacmods/apples"
+	},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/apples/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.zacmods.apples.Apples"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

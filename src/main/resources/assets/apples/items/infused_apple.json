@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "apples:item/infused_apple",
+    "tints": [
+      {
+        "type": "minecraft:potion",
+        "default": -13083194
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      }
+    ]
+  }
+}

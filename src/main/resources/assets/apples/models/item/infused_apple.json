@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "apples:item/infused_apple_body",
+    "layer1": "apples:item/infused_apple_overlay"
+  }
+}

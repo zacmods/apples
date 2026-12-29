@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": "minecraft:netherite_scrap",
+    "G": "minecraft:gold_ingot",
+    "A": "minecraft:golden_apple"
+  },
+  "pattern": [
+    "GSG",
+    "SAS",
+    "GSG"
+  ],
+  "result": {
+    "id": "apples:netherite_apple"
+  }
+}
