@@ -76,7 +76,7 @@ public class ApplesGameTest {
 
 	@GameTest
 	public void eatingInfusedAppleAppliesPotion(GameTestHelper helper) {
-		LivingEntity zombie = helper.spawn(EntityType.ZOMBIE, 1, 1, 1);
+		LivingEntity zombie = helper.spawnMob(EntityType.ZOMBIE, 1, 1, 1).withNoFreeWill().spawn();
 		CraftingInput input = CraftingInput.of(2, 1, List.of(new ItemStack(Items.APPLE), potion(Potions.SWIFTNESS)));
 		ItemStack apple = AppleInfusionRecipe.INSTANCE.assemble(input);
 
@@ -88,7 +88,7 @@ public class ApplesGameTest {
 
 	@GameTest
 	public void eatingNetheriteAppleAppliesEffects(GameTestHelper helper) {
-		LivingEntity zombie = helper.spawn(EntityType.ZOMBIE, 1, 1, 1);
+		LivingEntity zombie = helper.spawnMob(EntityType.ZOMBIE, 1, 1, 1).withNoFreeWill().spawn();
 
 		new ItemStack(ModItems.NETHERITE_APPLE).finishUsingItem(helper.getLevel(), zombie);
 
@@ -99,7 +99,7 @@ public class ApplesGameTest {
 
 	@GameTest
 	public void amethystAppleClearsHarmfulEffects(GameTestHelper helper) {
-		LivingEntity zombie = helper.spawn(EntityType.ZOMBIE, 1, 1, 1);
+		LivingEntity zombie = helper.spawnMob(EntityType.ZOMBIE, 1, 1, 1).withNoFreeWill().spawn();
 		zombie.addEffect(new net.minecraft.world.effect.MobEffectInstance(MobEffects.WEAKNESS, 600));
 		zombie.addEffect(new net.minecraft.world.effect.MobEffectInstance(MobEffects.STRENGTH, 600));
 
