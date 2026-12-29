@@ -44,3 +44,14 @@ jar {
 		rename { "${it}_$projectName" }
 	}
 }
+
+// Server game tests live in src/gametest and run as part of `./gradlew build`.
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = "apples-test"
+		enableGameTests = true
+		enableClientGameTests = false
+		eula = true // By setting this to true, you agree to the Minecraft EULA.
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"schemaVersion": 1,
+	"id": "apples-test",
+	"version": "1.0.0",
+	"name": "Apples tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"com.zacmods.apples.test.ApplesGameTest"
+		]
+	}
+}
