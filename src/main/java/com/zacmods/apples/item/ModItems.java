@@ -116,6 +116,26 @@ public final class ModItems {
 							.build())
 	);
 
+	/** Quartz: a clean hit of strength. */
+	public static final Item QUARTZ_APPLE = oreApple("quartz_apple", Rarity.UNCOMMON, effects(
+			new MobEffectInstance(MobEffects.STRENGTH, 90 * SECONDS, 0)
+	));
+
+	/** Echo shard: for the Deep Dark. Clears Darkness and Blindness and gives long Night Vision. */
+	public static final Item ECHO_APPLE = register(
+			"echo_apple",
+			Item::new,
+			new Item.Properties()
+					.rarity(Rarity.RARE)
+					.food(ORE_APPLE_FOOD, Consumables.defaultFood()
+							.onConsume(new RemoveStatusEffectsConsumeEffect(HolderSet.direct(
+									MobEffects.DARKNESS,
+									MobEffects.BLINDNESS
+							)))
+							.onConsume(effects(new MobEffectInstance(MobEffects.NIGHT_VISION, 5 * MINUTES, 0)))
+							.build())
+	);
+
 	/** Emerald: the trader's apple. Villagers love you for a while. */
 	public static final Item EMERALD_APPLE = oreApple("emerald_apple", Rarity.UNCOMMON, effects(
 			new MobEffectInstance(MobEffects.HERO_OF_THE_VILLAGE, 5 * MINUTES, 0),
@@ -164,6 +184,8 @@ public final class ModItems {
 				output.accept(REDSTONE_APPLE);
 				output.accept(LAPIS_APPLE);
 				output.accept(AMETHYST_APPLE);
+				output.accept(QUARTZ_APPLE);
+				output.accept(ECHO_APPLE);
 				output.accept(EMERALD_APPLE);
 				output.accept(DIAMOND_APPLE);
 				output.accept(NETHERITE_APPLE);

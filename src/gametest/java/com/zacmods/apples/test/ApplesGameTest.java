@@ -110,4 +110,18 @@ public class ApplesGameTest {
 		check(zombie.hasEffect(MobEffects.NIGHT_VISION), helper, "amethyst apple should give Night Vision");
 		helper.succeed();
 	}
+
+	@GameTest
+	public void quartzAndEchoApplesWork(GameTestHelper helper) {
+		LivingEntity zombie = helper.spawnMob(EntityTypes.ZOMBIE, 1, 1, 1).withNoFreeWill().spawn();
+		zombie.addEffect(new net.minecraft.world.effect.MobEffectInstance(MobEffects.DARKNESS, 600));
+
+		new ItemStack(ModItems.QUARTZ_APPLE).finishUsingItem(helper.getLevel(), zombie);
+		new ItemStack(ModItems.ECHO_APPLE).finishUsingItem(helper.getLevel(), zombie);
+
+		check(zombie.hasEffect(MobEffects.STRENGTH), helper, "quartz apple should give Strength");
+		check(!zombie.hasEffect(MobEffects.DARKNESS), helper, "echo apple should remove Darkness");
+		check(zombie.hasEffect(MobEffects.NIGHT_VISION), helper, "echo apple should give Night Vision");
+		helper.succeed();
+	}
 }

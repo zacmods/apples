@@ -33,5 +33,7 @@
   "item.apples.amethyst_apple": "Amethyst Apple",
   "item.apples.emerald_apple": "Emerald Apple",
   "item.apples.diamond_apple": "Diamond Apple",
-  "item.apples.netherite_apple": "Netherite Apple"
+  "item.apples.netherite_apple": "Netherite Apple",
+  "item.apples.quartz_apple": "Quartz Apple",
+  "item.apples.echo_apple": "Echo Apple"
 }

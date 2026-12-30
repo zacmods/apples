@@ -25,6 +25,8 @@ material around an apple, except netherite.
 | Redstone | 8 redstone dust + apple | Speed II, Haste II (0:30) |
 | Lapis | 8 lapis lazuli + apple | 7 XP points, Luck (2:00) |
 | Amethyst | 8 amethyst shards + apple | Clears harmful effects, Night Vision (1:30) |
+| Quartz | 8 nether quartz + apple | Strength I (1:30) |
+| Echo | 8 echo shards + apple | Clears Darkness and Blindness, Night Vision (5:00) |
 | Emerald | 8 emeralds + apple | Hero of the Village, Luck (5:00) |
 | Diamond | 8 diamonds + apple | Regeneration II (0:10), Absorption II (2:00), Resistance I (2:00) |
 | Netherite | golden apple + 4 netherite scrap + 4 gold ingots | Regeneration II (0:20), Absorption IV (2:00), Resistance II (3:00), Strength I (3:00), Fire Resistance (5:00); survives lava |
